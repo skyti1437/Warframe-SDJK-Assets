@@ -25,9 +25,11 @@
 | --- | --- | --- | --- | ---: | --- |
 | `fonts-sc-enhanced` | 简体中文增强字体（Noto Sans CJK SC） | `assets-v1.0.0` | `fonts-sc-enhanced-1.0.0.zip` | 33,444,683 B | 后台按需自动拉取 / 面板安装 |
 | `wiki-intro` | Wiki 完整长文资料包（中/英） | `assets-v1.0.0` | `wiki-intro-1.0.0.zip` | 5,575,250 B | 开启长文后按需自动拉取 / 面板安装 |
-| `locale-tc` | 繁体中文界面、术语与指令包 | `assets-v1.1.0` | `locale-tc-1.0.0.zip` | 2,177,125 B | 仅 Web 面板按需安装 |
+| `locale-tc` | 繁体中文界面、术语与指令包 | `assets-v1.2.0` | `locale-tc-1.1.0.zip` | 2,219,122 B | 仅 Web 面板按需安装 |
 | `fonts-tc` | 繁体中文字体（Noto Sans CJK TC） | `assets-v1.1.0` | `fonts-tc-1.0.0.zip` | 33,442,019 B | 面板安装 / 繁中出图时自动补拉 |
 
 ## 许可说明
 
 - `fonts-sc-enhanced` 与 `fonts-tc` 包含的 Noto Sans CJK 字体遵循 **SIL Open Font License 1.1**（详见各自压缩包内的 `OFL.txt`）。
+- `wiki-intro` 整理的词条说明分别源自 [wiki.warframe.com](https://wiki.warframe.com/)（**CC BY-NC-SA 3.0**）与[灰机 Warframe 中文维基](https://warframe.huijiwiki.com/)（**CC BY-NC-SA 4.0**），遵循署名—非商业性使用—相同方式共享许可。
+- `locale-tc` 术语对照基于 Digital Extremes 官方游戏客户端繁体中文文本整理，遵循 Warframe Fan Content 非商业内容规范，不构成官方认可或关联。
